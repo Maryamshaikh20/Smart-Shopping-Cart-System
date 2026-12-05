@@ -85,3 +85,17 @@ The Smart Shopping Cart and Recommendation System combines shopping functionalit
 
 ---
 **Academic Project – Data Structures**
+
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/Dashboard.PNG)
+
+### All Products
+![All Products](screenshots/All%20Products.PNG)
+
+### Shopping Cart
+![Shopping Cart](screenshots/Shopping%20Cart.PNG)
+
+### Product Recommendations
+![Product Recommendations](screenshots/Product%20Recommendations.PNG)
